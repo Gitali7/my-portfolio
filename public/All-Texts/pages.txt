@@ -1,0 +1,123 @@
+HOME PAGE: 
+
+- Turning Vision Into Reality With Code And Design. 
+- As a final-year MSc Data Science student, I specialize in applying advanced AI/ML techniques to solve real-world problems. 
+My portfolio highlights projects in predictive modeling, natural language processing, and data visualization
+
+--------------------------------------------------------------
+
+ABOUT PAGE:
+
+- Passion Fuels Purpose! 
+
+-Hi, I'm Shaik Mahammad Ali, a Data Scientist and AI/ML Developer with a passion for transforming complex data into intelligent, user‑centered solutions. 
+With 4 years of experience in the field, I specialize in machine learning, deep learning, and data‑driven application development, always seeking innovative ways to bring ideas to life.
+
+- I believe that design is about more than just making things look pretty – it's about solving problems and 
+creating intuitive, enjoyable experiences for users. 
+
+- Whether I'm working on a website, mobile app, or 
+other digital product, I bring my commitment to design excellence and user-centered thinking to 
+every project I work on. I look forward to the opportunity to bring my skills and passion to your next project.
+
+--------------------------------------------------------------
+
+EXPERIENCE: 
+
+Python Backend Developer Intern @ Tech Veda  
+2025 – Present | Kadapa, India
+Contributing to backend development tasks using Python, Flask/Django, and REST APIs.
+Assisting in building and optimizing server‑side logic, database models, and API integrations.
+Collaborating with the team to troubleshoot issues, improve performance, and ensure scalability.
+Gaining hands‑on experience in deployment workflows, version control (Git), and debugging..
+--------------------------------------------------------------
+
+EDUCATION:
+
+-Bachelor of Science in Data Science  
+2021 – 2025 | VIT‑AP University, Thullur, Andhra Pradesh
+Relevant coursework: Data Structures & Algorithms, Computer Systems Engineering, Artificial Intelligence, Machine Learning, and Data Visualization.
+Built foundational skills in Python, SQL, and applied statistics for data analysis.
+
+-Master of Science in Data Science  
+2025 – 2026 | VIT‑AP University, Thullur, Andhra Pradesh
+Master’s project focused on Deep Learning, developing a novel neural network architecture for Natural Language Understanding (NLP).
+Specialized in AI/ML model deployment, advanced analytics, and computer vision applications.
+
+-Online Coursework  
+IBM & Other Platforms
+IBM: Python for AI & Development – Practical training in Python programming, AI workflows, and backend development.
+IBM: SQL & Databases – Hands‑on experience with SQL queries, database design, and Oracle database management.
+
+Additional coursework in Reinforcement Learning, Computer Vision, and Machine Learning Engineering via Coursera and EdX.
+
+--------------------------------------------------------------
+
+PROJECTS PAGE:
+
+-Credit Score Prediction System
+Built a machine learning model to predict credit scores using classification algorithms (XGBoost, Random Forest).
+Achieved high accuracy by applying feature engineering, data preprocessing, and model optimization.
+Designed a user‑friendly interface for input and prediction visualization.
+
+-Fraud Detection Application
+Developed a fraud detection system using Python, Scikit‑learn, and TensorFlow.
+Implemented supervised learning models to classify fraudulent vs. legitimate transactions.
+Enhanced reliability by integrating real‑time data pipelines and anomaly detection techniques.
+
+-AI Chatbot
+Created an NLP‑based chatbot using transformer models (BERT) for intelligent conversation.
+Integrated with backend APIs to provide contextual responses and document retrieval.
+Deployed on cloud infrastructure for scalability and accessibility.
+
+-Medical Image Segmentation
+Designed a deep learning model using CNN + U‑Net architecture for medical image analysis.
+Achieved strong segmentation accuracy for healthcare applications.
+Applied computer vision techniques to improve diagnostic reliability.
+
+-Stock Price Prediction App
+Built an LSTM‑based forecasting model with a Streamlit interface.
+Forecasted Nifty50 stock prices with 85% accuracy.
+Enabled interactive visualization for end‑users.
+
+-Solar Farm Optimization with AI
+Combined CNN + LSTM models to analyze satellite imagery and time‑series data.
+Detected faulty solar panels and predicted energy output.
+Improved renewable energy reliability through AI‑driven insights.
+
+--------------------------------------------------------------
+
+Certifications & Learning Journey
+Every certification is a step toward mastering AI and Data Science
+
+Python for Data Science and AI (IBM)  
+Completed industry‑recognized training covering Python fundamentals, data analysis, visualization, and AI applications.
+Issued Sep 2025 | Credential ID: 8c3a7450‑70c4‑489d‑b238‑d0e5aaae7274
+
+Python for Data Science, AI & Development (IBM)  
+Practical training in Python programming, AI workflows, and backend development.
+Issued Sep 2025 | Credential ID: 7ELF62NP250J
+
+SQL (Intermediate) – HackerRank  
+Validated hands‑on expertise in SQL queries, database management, and analytics.
+Issued Sep 2025
+
+Career Essentials in Data Analysis (Microsoft & LinkedIn)  
+Gained practical skills in data analysis, visualization, and storytelling for business impact.
+Issued Aug 2025
+
+Python for Data Science – Reliance Foundation Skilling Academy  
+Focused on Python programming for analytics and machine learning workflows.
+Issued Aug 2025
+
+Data Analytics Job Simulation (Deloitte Australia – Forage)  
+Completed a real‑world simulation project applying data analytics techniques to business problems.
+Issued Jul 2025 | Credential ID: 74vLN8G7N5SYC9B7k
+
+Introduction to Career Skills in Data Analytics (LinkedIn Learning)  
+Learned foundational career skills for data analytics roles, including problem‑solving and communication.
+Issued Jul 2025
+
+
+
+
